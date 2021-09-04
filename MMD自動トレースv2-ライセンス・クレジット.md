@@ -4,7 +4,7 @@
 
 3D人体関節位置データ(json)はUnity等、他のアプリケーションでもご利用いただけます。
 
-MMD自動トレース挑戦の記録：https://www.upload.nicovideo.jp/garage/series/87034
+MMD自動トレース挑戦の記録：https://www.nicovideo.jp/series/87034
 
 MMD自動トレース配布：https://qiita.com/miu200521358/items/fb0a7bcf2764d7797e26
 
